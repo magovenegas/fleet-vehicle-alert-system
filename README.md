@@ -1,5 +1,9 @@
 # 🚨 Sistema de Alerta Temprana para Flota Vehicular en AWS
 
+![Badge](https://img.shields.io/badge/AWS-Serverless-FF9900?style=for-the-badge&logo=amazon-aws)
+![Badge](https://img.shields.io/badge/Python-3.12-3776ab?style=for-the-badge&logo=python)
+![Badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
 Un sistema serverless que recibe y procesa eventos de vehículos en tiempo real,
 detecta emergencias y envía alertas por correo automáticamente.
 
