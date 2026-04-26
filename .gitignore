@@ -1,0 +1,30 @@
+# Archivos de entorno (credenciales)
+.env
+.env.local
+*.env
+secrets.json
+credentials.json
+
+# Carpetas pesadas
+node_modules/
+__pycache__/
+*.pyc
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.k6/
+results/
